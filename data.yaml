@@ -1,0 +1,13 @@
+nc: 7
+names:
+- ambulance
+- army vehicle
+- auto rickshaw
+- bicycle
+- bus
+- car
+- garbagevan
+path: .
+train: train/images
+val: val/images
+test: test/images

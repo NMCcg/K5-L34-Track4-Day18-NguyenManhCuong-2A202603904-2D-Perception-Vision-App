@@ -1,0 +1,8 @@
+weights: E:\K5-L34-Track4-Day18-NguyenManhCuong-2A202603904-2D-Perception-Vision-App\models\final.pt
+data: data.yaml
+split: test
+conf: 0.35
+Precision(B): 0.3514
+Recall(B): 0.7004
+mAP50(B): 0.1962
+mAP50-95(B): 0.1460
